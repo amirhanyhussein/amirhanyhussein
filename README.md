@@ -8,8 +8,8 @@ Senior Software Engineer & Technical Lead. I started in native Android and have 
 **Selected work**
 - [Britishey](https://britishey.com) · [Google Play](https://play.google.com/store/apps/details?id=com.britishey.app): learning platform
 - ERP Al Hazm · [Google Play](https://play.google.com/store/apps/details?id=com.alhazmqatar.erp) · [App Store](https://apps.apple.com/eg/app/erp-al-hazm/id6825119344): HR and ERP for a retail company in Qatar
-- Doctorak: clinic management SaaS
-- AlSala · [Google Play](https://play.google.com/store/apps/details?id=net.apppump.alsala): SaaS for sports academies
+- Doctorak · [Google Play](https://play.google.com/store/apps/details?id=net.apppump.doctork) · [App Store](https://apps.apple.com/app/id6849214744): clinic management SaaS
+- AlSala · [Google Play](https://play.google.com/store/apps/details?id=net.apppump.alsala) · [App Store](https://apps.apple.com/app/id6849215203): SaaS for sports academies
 - Jeera · [Google Play](https://play.google.com/store/apps/details?id=com.symll.geera) · [App Store](https://apps.apple.com/app/id6839406995): building management
 - KimCam Academy · [Google Play](https://play.google.com/store/apps/details?id=com.kimcamacademy.kim_cam) · [App Store](https://apps.apple.com/mx/app/kimcam/id1642166778): e-learning
 
